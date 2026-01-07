@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "businessId": "1",
+    "userId": 3,
+    "rating": 5,
+    "reviewText": "Amazing food! The butter chicken was absolutely delicious. The ambiance is great and staff is very courteous.",
+    "reviewSource": "LOCAL"
+  },
+  {
+    "id": 2,
+    "businessId": "1",
+    "userId": 4,
+    "rating": 4,
+    "reviewText": "Great place for North Indian food. Slightly expensive but worth it for the quality.",
+    "reviewSource": "GOOGLE"
+  },
+  {
+    "id": 3,
+    "businessId": "2",
+    "userId": 5,
+    "rating": 5,
+    "reviewText": "Best dosas in Delhi! Authentic South Indian taste. The filter coffee is a must-try.",
+    "reviewSource": "LOCAL"
+  },
+  {
+    "id": 4,
+    "businessId": "3",
+    "userId": 6,
+    "rating": 4,
+    "reviewText": "Good Chinese food with decent portions. The Manchurian is exceptional.",
+    "reviewSource": "LOCAL"
+  },
+  {
+    "id": 5,
+    "businessId": "4",
+    "userId": 7,
+    "rating": 3,
+    "reviewText": "Average fast food place. Quick service but nothing extraordinary.",
+    "reviewSource": "FACEBOOK"
+  },
+  {
+    "id": 6,
+    "businessId": "5",
+    "userId": 8,
+    "rating": 5,
+    "reviewText": "Luxurious stay with impeccable service. The rooftop restaurant has amazing views!",
+    "reviewSource": "GOOGLE"
+  },
+  {
+    "id": 7,
+    "businessId": "7",
+    "userId": 2,
+    "rating": 5,
+    "reviewText": "Quick response and professional service. Fixed our plumbing issue in no time. Highly recommended!",
+    "reviewSource": "LOCAL"
+  },
+  {
+    "id": 8,
+    "businessId": "8",
+    "userId": 9,
+    "rating": 4,
+    "reviewText": "Reliable electricians. They arrived on time and completed the work efficiently.",
+    "reviewSource": "LOCAL"
+  },
+  {
+    "id": 9,
+    "businessId": "9",
+    "userId": 10,
+    "rating": 5,
+    "reviewText": "Excellent hospital with modern facilities. The doctors are very experienced and caring.",
+    "reviewSource": "GOOGLE"
+  },
+  {
+    "id": 10,
+    "businessId": "10",
+    "userId": 2,
+    "rating": 4,
+    "reviewText": "Good family clinic. Dr. Sharma is very thorough in his diagnosis.",
+    "reviewSource": "LOCAL"
+  },
+  {
+    "id": 11,
+    "businessId": "1",
+    "userId": 6,
+    "rating": 5,
+    "reviewText": "Perfect place for family dinners. The dal makhani is to die for!",
+    "reviewSource": "LOCAL"
+  },
+  {
+    "id": 12,
+    "businessId": "12",
+    "userId": 3,
+    "rating": 5,
+    "reviewText": "Beautiful resort! Perfect for a weekend getaway. The nature walks are refreshing.",
+    "reviewSource": "GOOGLE"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Rajpur Road",
+    "cityId": 1,
+    "pincode": 248001,
+    "latitude": 30.3398,
+    "longitude": 78.0503
+  },
+  {
+    "id": 2,
+    "name": "Paltan Bazaar",
+    "cityId": 1,
+    "pincode": 248001,
+    "latitude": 30.3255,
+    "longitude": 78.0436
+  },
+  {
+    "id": 3,
+    "name": "Patel Nagar",
+    "cityId": 1,
+    "pincode": 248001,
+    "latitude": 30.3486,
+    "longitude": 78.0355
+  },
+  {
+    "id": 4,
+    "name": "Har Ki Pauri",
+    "cityId": 2,
+    "pincode": 249401,
+    "latitude": 29.9458,
+    "longitude": 78.1647
+  },
+  {
+    "id": 5,
+    "name": "Connaught Place",
+    "cityId": 3,
+    "pincode": 110001,
+    "latitude": 28.6315,
+    "longitude": 77.2167
+  },
+  {
+    "id": 6,
+    "name": "Karol Bagh",
+    "cityId": 3,
+    "pincode": 110005,
+    "latitude": 28.6519,
+    "longitude": 77.1905
+  },
+  {
+    "id": 7,
+    "name": "Andheri West",
+    "cityId": 4,
+    "pincode": 400053,
+    "latitude": 19.1136,
+    "longitude": 72.8697
+  },
+  {
+    "id": 8,
+    "name": "Bandra",
+    "cityId": 4,
+    "pincode": 400050,
+    "latitude": 19.0596,
+    "longitude": 72.8295
+  },
+  {
+    "id": 9,
+    "name": "Koregaon Park",
+    "cityId": 5,
+    "pincode": 411001,
+    "latitude": 18.5362,
+    "longitude": 73.8958
+  },
+  {
+    "id": 10,
+    "name": "Koramangala",
+    "cityId": 6,
+    "pincode": 560034,
+    "latitude": 12.9352,
+    "longitude": 77.6245
+  },
+  {
+    "id": 11,
+    "name": "Indiranagar",
+    "cityId": 6,
+    "pincode": 560038,
+    "latitude": 12.9719,
+    "longitude": 77.6412
+  },
+  {
+    "id": 12,
+    "name": "T Nagar",
+    "cityId": 7,
+    "pincode": 600017,
+    "latitude": 13.0418,
+    "longitude": 80.2341
+  }
+]

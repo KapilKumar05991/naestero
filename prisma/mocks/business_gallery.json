@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "businessId": "1",
+    "imageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+    "alt": "Restaurant interior view"
+  },
+  {
+    "id": 2,
+    "businessId": "1",
+    "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1",
+    "alt": "Delicious food platter"
+  },
+  {
+    "id": 3,
+    "businessId": "2",
+    "imageUrl": "https://images.unsplash.com/photo-1630409346706-8fa96f7be6f6",
+    "alt": "South Indian dosa"
+  },
+  {
+    "id": 4,
+    "businessId": "2",
+    "imageUrl": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976",
+    "alt": "Traditional filter coffee"
+  },
+  {
+    "id": 5,
+    "businessId": "3",
+    "imageUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43",
+    "alt": "Chinese noodles"
+  },
+  {
+    "id": 6,
+    "businessId": "4",
+    "imageUrl": "https://images.unsplash.com/photo-1571091718767-18b5b1457add",
+    "alt": "Fast food burgers"
+  },
+  {
+    "id": 7,
+    "businessId": "5",
+    "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+    "alt": "Luxury hotel room"
+  },
+  {
+    "id": 8,
+    "businessId": "5",
+    "imageUrl": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb",
+    "alt": "Hotel lobby"
+  },
+  {
+    "id": 9,
+    "businessId": "6",
+    "imageUrl": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+    "alt": "Budget hotel room"
+  },
+  {
+    "id": 10,
+    "businessId": "9",
+    "imageUrl": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d",
+    "alt": "Hospital exterior"
+  },
+  {
+    "id": 11,
+    "businessId": "9",
+    "imageUrl": "https://images.unsplash.com/photo-1538108149393-fbbd81895907",
+    "alt": "Modern hospital facility"
+  },
+  {
+    "id": 12,
+    "businessId": "12",
+    "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+    "alt": "Resort garden view"
+  }
+]

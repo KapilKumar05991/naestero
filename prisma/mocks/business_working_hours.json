@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "businessId": "1",
+    "day": "Monday",
+    "openTime": "2024-01-01T11:00:00.000Z",
+    "closeTime": "2024-01-01T23:00:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 2,
+    "businessId": "1",
+    "day": "Tuesday",
+    "openTime": "2024-01-01T11:00:00.000Z",
+    "closeTime": "2024-01-01T23:00:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 3,
+    "businessId": "1",
+    "day": "Wednesday",
+    "openTime": "2024-01-01T11:00:00.000Z",
+    "closeTime": "2024-01-01T23:00:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 4,
+    "businessId": "1",
+    "day": "Thursday",
+    "openTime": "2024-01-01T11:00:00.000Z",
+    "closeTime": "2024-01-01T23:00:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 5,
+    "businessId": "1",
+    "day": "Friday",
+    "openTime": "2024-01-01T11:00:00.000Z",
+    "closeTime": "2024-01-01T23:00:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 6,
+    "businessId": "1",
+    "day": "Saturday",
+    "openTime": "2024-01-01T11:00:00.000Z",
+    "closeTime": "2024-01-01T23:30:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 7,
+    "businessId": "1",
+    "day": "Sunday",
+    "openTime": "2024-01-01T11:00:00.000Z",
+    "closeTime": "2024-01-01T23:30:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 8,
+    "businessId": "5",
+    "day": "Monday",
+    "openTime": "2024-01-01T00:00:00.000Z",
+    "closeTime": "2024-01-01T23:59:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 9,
+    "businessId": "5",
+    "day": "Tuesday",
+    "openTime": "2024-01-01T00:00:00.000Z",
+    "closeTime": "2024-01-01T23:59:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 10,
+    "businessId": "7",
+    "day": "Monday",
+    "openTime": "2024-01-01T09:00:00.000Z",
+    "closeTime": "2024-01-01T18:00:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 11,
+    "businessId": "9",
+    "day": "Monday",
+    "openTime": "2024-01-01T00:00:00.000Z",
+    "closeTime": "2024-01-01T23:59:00.000Z",
+    "isClosed": false
+  },
+  {
+    "id": 12,
+    "businessId": "9",
+    "day": "Sunday",
+    "openTime": "2024-01-01T00:00:00.000Z",
+    "closeTime": "2024-01-01T23:59:00.000Z",
+    "isClosed": false
+  }
+]

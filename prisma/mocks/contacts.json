@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "businessId": "1",
+    "phone": "0135-2715432",
+    "email": "info@masalahouse.com",
+    "website": "https://masalahouse.com",
+    "whatsapp": "9876543210"
+  },
+  {
+    "id": 2,
+    "businessId": "2",
+    "phone": "011-26225588",
+    "email": "contact@sagarratna.com",
+    "website": "https://sagarratna.in",
+    "whatsapp": "9876543219"
+  },
+  {
+    "id": 3,
+    "businessId": "3",
+    "phone": "022-26543210",
+    "email": "hello@dragonwok.com",
+    "website": "https://dragonwok.com",
+    "whatsapp": "9876543212"
+  },
+  {
+    "id": 4,
+    "businessId": "4",
+    "phone": "080-41234567",
+    "email": "orders@quickbites.in",
+    "website": "https://quickbites.in",
+    "whatsapp": "9876543213"
+  },
+  {
+    "id": 5,
+    "businessId": "5",
+    "phone": "011-23456789",
+    "email": "reservations@grandplaza.com",
+    "website": "https://grandplazadelhi.com",
+    "whatsapp": "9876543215"
+  },
+  {
+    "id": 6,
+    "businessId": "6",
+    "phone": "020-25678901",
+    "email": "info@budgetinn.com",
+    "website": "https://budgetinn.in",
+    "whatsapp": "9876543214"
+  },
+  {
+    "id": 7,
+    "businessId": "7",
+    "phone": "9876543220",
+    "email": null,
+    "website": null,
+    "whatsapp": "9876543220"
+  },
+  {
+    "id": 8,
+    "businessId": "8",
+    "phone": "022-28765432",
+    "email": "service@powerupelectrical.com",
+    "website": "https://powerupelectrical.com",
+    "whatsapp": "9876543217"
+  },
+  {
+    "id": 9,
+    "businessId": "9",
+    "phone": "080-26789012",
+    "email": "appointments@citycare.in",
+    "website": "https://citycarehospital.in",
+    "whatsapp": "9876543216"
+  },
+  {
+    "id": 10,
+    "businessId": "10",
+    "phone": "044-28901234",
+    "email": "info@healthfirst.com",
+    "website": null,
+    "whatsapp": "9876543218"
+  },
+  {
+    "id": 11,
+    "businessId": "11",
+    "phone": "0141-2345678",
+    "email": "bookings@spiceroute.in",
+    "website": null,
+    "whatsapp": "9876543211"
+  },
+  {
+    "id": 12,
+    "businessId": "12",
+    "phone": "0135-2789456",
+    "email": "reservations@greenvalley.com",
+    "website": "https://greenvalleyresort.in",
+    "whatsapp": "9876543214"
+  }
+]

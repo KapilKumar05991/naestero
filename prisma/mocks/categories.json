@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Restaurants",
+    "description": "Find the best restaurants, cafes, and eateries",
+    "status": true,
+    "icon": "utensils",
+    "backgroundColor": "#FF6B6B",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 2,
+    "name": "Hotels",
+    "description": "Book hotels and accommodations",
+    "status": true,
+    "icon": "hotel",
+    "backgroundColor": "#4ECDC4",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 3,
+    "name": "Home Services",
+    "description": "Plumbers, electricians, carpenters and more",
+    "status": true,
+    "icon": "wrench",
+    "backgroundColor": "#45B7D1",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 4,
+    "name": "Healthcare",
+    "description": "Hospitals, clinics, doctors and medical services",
+    "status": true,
+    "icon": "heart-pulse",
+    "backgroundColor": "#96CEB4",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 5,
+    "name": "Education",
+    "description": "Schools, colleges, coaching centers",
+    "status": true,
+    "icon": "graduation-cap",
+    "backgroundColor": "#FFEAA7",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 6,
+    "name": "Real Estate",
+    "description": "Properties, builders, and real estate agents",
+    "status": true,
+    "icon": "building",
+    "backgroundColor": "#DFE6E9",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 7,
+    "name": "Automotive",
+    "description": "Car dealers, service centers, spare parts",
+    "status": true,
+    "icon": "car",
+    "backgroundColor": "#A29BFE",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 8,
+    "name": "Beauty & Spa",
+    "description": "Salons, spas, beauty parlours",
+    "status": true,
+    "icon": "sparkles",
+    "backgroundColor": "#FD79A8",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 9,
+    "name": "Shopping",
+    "description": "Malls, markets, retail stores",
+    "status": true,
+    "icon": "shopping-bag",
+    "backgroundColor": "#FDCB6E",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 10,
+    "name": "Professional Services",
+    "description": "Lawyers, CAs, consultants",
+    "status": true,
+    "icon": "briefcase",
+    "backgroundColor": "#6C5CE7",
+    "parentId": null,
+    "level": 1
+  },
+  {
+    "id": 11,
+    "name": "North Indian",
+    "description": "North Indian cuisine restaurants",
+    "status": true,
+    "icon": "utensils",
+    "backgroundColor": "#FF6B6B",
+    "parentId": 1,
+    "level": 2
+  },
+  {
+    "id": 12,
+    "name": "South Indian",
+    "description": "South Indian cuisine restaurants",
+    "status": true,
+    "icon": "utensils",
+    "backgroundColor": "#FF6B6B",
+    "parentId": 1,
+    "level": 2
+  },
+  {
+    "id": 13,
+    "name": "Chinese",
+    "description": "Chinese cuisine restaurants",
+    "status": true,
+    "icon": "utensils",
+    "backgroundColor": "#FF6B6B",
+    "parentId": 1,
+    "level": 2
+  },
+  {
+    "id": 14,
+    "name": "Fast Food",
+    "description": "Quick service restaurants",
+    "status": true,
+    "icon": "utensils",
+    "backgroundColor": "#FF6B6B",
+    "parentId": 1,
+    "level": 2
+  },
+  {
+    "id": 15,
+    "name": "Budget Hotels",
+    "description": "Affordable accommodation",
+    "status": true,
+    "icon": "hotel",
+    "backgroundColor": "#4ECDC4",
+    "parentId": 2,
+    "level": 2
+  },
+  {
+    "id": 16,
+    "name": "Luxury Hotels",
+    "description": "5-star and premium hotels",
+    "status": true,
+    "icon": "hotel",
+    "backgroundColor": "#4ECDC4",
+    "parentId": 2,
+    "level": 2
+  },
+  {
+    "id": 17,
+    "name": "Plumbers",
+    "description": "Plumbing services",
+    "status": true,
+    "icon": "wrench",
+    "backgroundColor": "#45B7D1",
+    "parentId": 3,
+    "level": 2
+  },
+  {
+    "id": 18,
+    "name": "Electricians",
+    "description": "Electrical repair services",
+    "status": true,
+    "icon": "zap",
+    "backgroundColor": "#45B7D1",
+    "parentId": 3,
+    "level": 2
+  },
+  {
+    "id": 19,
+    "name": "Hospitals",
+    "description": "Multi-specialty hospitals",
+    "status": true,
+    "icon": "hospital",
+    "backgroundColor": "#96CEB4",
+    "parentId": 4,
+    "level": 2
+  },
+  {
+    "id": 20,
+    "name": "Clinics",
+    "description": "Medical clinics and OPDs",
+    "status": true,
+    "icon": "stethoscope",
+    "backgroundColor": "#96CEB4",
+    "parentId": 4,
+    "level": 2
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "businessId": "1",
+    "question": "Do you have parking facilities?",
+    "answer": "Yes, we have free parking available for all our customers. We can accommodate up to 20 vehicles."
+  },
+  {
+    "id": 2,
+    "businessId": "1",
+    "question": "Do you accept credit cards?",
+    "answer": "Yes, we accept all major credit and debit cards including Visa, Mastercard, and American Express. We also accept UPI and digital wallets."
+  },
+  {
+    "id": 3,
+    "businessId": "1",
+    "question": "Do you have vegetarian options?",
+    "answer": "Absolutely! We have an extensive vegetarian menu with over 50 dishes to choose from."
+  },
+  {
+    "id": 4,
+    "businessId": "2",
+    "question": "Are your dishes 100% vegetarian?",
+    "answer": "Yes, Sagar Ratna is a pure vegetarian restaurant. We do not serve any non-vegetarian items."
+  },
+  {
+    "id": 5,
+    "businessId": "2",
+    "question": "Do you offer home delivery?",
+    "answer": "Yes, we offer home delivery within 5km radius. You can order through our website or popular delivery apps."
+  },
+  {
+    "id": 6,
+    "businessId": "3",
+    "question": "Is the food authentic Chinese?",
+    "answer": "Yes, our head chef is from China and we use authentic recipes and ingredients imported from Asia."
+  },
+  {
+    "id": 7,
+    "businessId": "4",
+    "question": "Do you have combo meals?",
+    "answer": "Yes, we have various combo meals starting from ₹199. Check our menu for details."
+  },
+  {
+    "id": 8,
+    "businessId": "5",
+    "question": "What is the check-in and check-out time?",
+    "answer": "Check-in time is 2:00 PM and check-out time is 12:00 PM noon. Early check-in and late check-out are subject to availability."
+  },
+  {
+    "id": 9,
+    "businessId": "5",
+    "question": "Do you provide airport shuttle service?",
+    "answer": "Yes, we provide complimentary airport shuttle service for our guests. Please inform us 24 hours in advance."
+  },
+  {
+    "id": 10,
+    "businessId": "5",
+    "question": "Is breakfast included in the room rate?",
+    "answer": "Yes, complimentary breakfast buffet is included for all room bookings."
+  },
+  {
+    "id": 11,
+    "businessId": "6",
+    "question": "Do you have AC rooms?",
+    "answer": "Yes, all our rooms are air-conditioned with individual temperature control."
+  },
+  {
+    "id": 12,
+    "businessId": "7",
+    "question": "Do you provide emergency services?",
+    "answer": "Yes, we provide 24/7 emergency plumbing services including holidays and weekends."
+  },
+  {
+    "id": 13,
+    "businessId": "7",
+    "question": "What areas do you serve?",
+    "answer": "We serve all areas in Dehradun and surrounding regions within 20km radius."
+  },
+  {
+    "id": 14,
+    "businessId": "8",
+    "question": "Are your electricians certified?",
+    "answer": "Yes, all our electricians are licensed and certified by the Electrical Safety Board."
+  },
+  {
+    "id": 15,
+    "businessId": "9",
+    "question": "Do you accept health insurance?",
+    "answer": "Yes, we accept all major health insurance plans. Please bring your insurance card during admission."
+  },
+  {
+    "id": 16,
+    "businessId": "9",
+    "question": "Do you have 24/7 emergency services?",
+    "answer": "Yes, our emergency department operates 24/7 with experienced doctors and modern facilities."
+  },
+  {
+    "id": 17,
+    "businessId": "9",
+    "question": "Can I book appointments online?",
+    "answer": "Yes, you can book appointments online through our website or mobile app."
+  },
+  {
+    "id": 18,
+    "businessId": "10",
+    "question": "Do you see patients without appointments?",
+    "answer": "Yes, we accept walk-in patients, but appointment holders get priority."
+  },
+  {
+    "id": 19,
+    "businessId": "11",
+    "question": "Do you cater for parties?",
+    "answer": "Yes, we offer catering services for parties, weddings, and corporate events. Contact us for customized menus."
+  },
+  {
+    "id": 20,
+    "businessId": "12",
+    "question": "Are pets allowed at the resort?",
+    "answer": "Yes, we are a pet-friendly resort. Please inform us in advance if you're bringing pets."
+  },
+  {
+    "id": 21,
+    "businessId": "12",
+    "question": "What activities are available?",
+    "answer": "We offer trekking, nature walks, bird watching, adventure sports, bonfire nights, and yoga sessions."
+  },
+  {
+    "id": 22,
+    "businessId": "12",
+    "question": "Is there a swimming pool?",
+    "answer": "Yes, we have an outdoor swimming pool with a separate children's pool area."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Uttarakhand",
+    "countryId": 1
+  },
+  {
+    "id": 2,
+    "name": "Delhi",
+    "countryId": 1
+  },
+  {
+    "id": 3,
+    "name": "Maharashtra",
+    "countryId": 1
+  },
+  {
+    "id": 4,
+    "name": "Karnataka",
+    "countryId": 1
+  },
+  {
+    "id": 5,
+    "name": "Tamil Nadu",
+    "countryId": 1
+  },
+  {
+    "id": 6,
+    "name": "West Bengal",
+    "countryId": 1
+  },
+  {
+    "id": 7,
+    "name": "Gujarat",
+    "countryId": 1
+  },
+  {
+    "id": 8,
+    "name": "Rajasthan",
+    "countryId": 1
+  },
+  {
+    "id": 9,
+    "name": "Punjab",
+    "countryId": 1
+  },
+  {
+    "id": 10,
+    "name": "Haryana",
+    "countryId": 1
+  },
+  {
+    "id": 11,
+    "name": "Uttar Pradesh",
+    "countryId": 1
+  },
+  {
+    "id": 12,
+    "name": "Madhya Pradesh",
+    "countryId": 1
+  }
+]

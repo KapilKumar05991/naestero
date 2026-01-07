@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Dehradun",
+    "stateId": 1,
+    "latitude": "30.3165",
+    "longitude": "78.0322"
+  },
+  {
+    "id": 2,
+    "name": "Haridwar",
+    "stateId": 1,
+    "latitude": "29.9457",
+    "longitude": "78.1642"
+  },
+  {
+    "id": 3,
+    "name": "New Delhi",
+    "stateId": 2,
+    "latitude": "28.6139",
+    "longitude": "77.2090"
+  },
+  {
+    "id": 4,
+    "name": "Mumbai",
+    "stateId": 3,
+    "latitude": "19.0760",
+    "longitude": "72.8777"
+  },
+  {
+    "id": 5,
+    "name": "Pune",
+    "stateId": 3,
+    "latitude": "18.5204",
+    "longitude": "73.8567"
+  },
+  {
+    "id": 6,
+    "name": "Bangalore",
+    "stateId": 4,
+    "latitude": "12.9716",
+    "longitude": "77.5946"
+  },
+  {
+    "id": 7,
+    "name": "Chennai",
+    "stateId": 5,
+    "latitude": "13.0827",
+    "longitude": "80.2707"
+  },
+  {
+    "id": 8,
+    "name": "Kolkata",
+    "stateId": 6,
+    "latitude": "22.5726",
+    "longitude": "88.3639"
+  },
+  {
+    "id": 9,
+    "name": "Ahmedabad",
+    "stateId": 7,
+    "latitude": "23.0225",
+    "longitude": "72.5714"
+  },
+  {
+    "id": 10,
+    "name": "Jaipur",
+    "stateId": 8,
+    "latitude": "26.9124",
+    "longitude": "75.7873"
+  },
+  {
+    "id": 11,
+    "name": "Chandigarh",
+    "stateId": 9,
+    "latitude": "30.7333",
+    "longitude": "76.7794"
+  },
+  {
+    "id": 12,
+    "name": "Gurgaon",
+    "stateId": 10,
+    "latitude": "28.4595",
+    "longitude": "77.0266"
+  }
+]

@@ -1,0 +1,349 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  ADMIN
+  USER
+}
+
+enum UserStatus {
+  ACTIVE
+  INACTIVE
+  BANNED
+}
+
+enum BusinessStatus {
+  PENDING
+  VERIFIED
+  REJECTED
+}
+
+enum ClaimStatus {
+  CLAIMIED
+  UNCLAIMIED
+  PENDING
+}
+
+enum Platform {
+  FACEBOOK
+  INSTAGRAM
+  LINKEDIN
+  YOUTUBE
+  TWITTER
+  OTHERS
+}
+
+enum ReviewSource {
+  LOCAL
+  GOOGLE
+  FACEBOOK
+}
+
+enum Placement {
+  HOMEPAGE_SLIDER
+  HOMEPAGE_BANNER
+  CATEGORY_TOP
+  CATEGORY_MIDDLE
+  CATEGORY_BOTTOM
+  SEARCH_PAGE
+  FOOTER_BANNER
+  BUSINESS_PAGE_SLIDER
+}
+
+enum BannerStatus {
+  ACTIVE
+  INACTIVE
+  EXPIRED
+}
+
+enum EnquirySource {
+  SEARCH
+  PROFILE
+  CALL
+  WHATSAPP
+}
+
+model User {
+  id              Int        @id @default(autoincrement())
+  name            String
+  email           String?    @unique
+  phone           String     @unique
+  password        String
+  role            UserRole   @default(USER)
+  avatar          String?
+  status          UserStatus @default(ACTIVE)
+  isEmailVerified Boolean    @default(false)
+  isPhoneVerified Boolean    @default(false)
+  lastLoginAt     DateTime   @default(now())
+
+  businesses  Business[]
+  userSession UserSession?
+  review      Review[]
+  reviewReply ReviewReply[]
+  favourite   Favourite[]
+  enquiry     Enquiry[]
+}
+
+model Category {
+  id              Int      @id @default(autoincrement())
+  name            String
+  description     String
+  status          Boolean  @default(true)
+  icon            String
+  image           String?
+  backgroundColor String?
+  parentId        Int?
+  level           Int      @default(1)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  parent   Category?  @relation("sub-categories", fields: [parentId], references: [id])
+  children Category[] @relation("sub-categories")
+
+  businesses Business[]
+}
+
+model Business {
+  id                  String         @id @default(uuid())
+  name                String
+  slug                String        
+  shortDescription    String
+  detailedDescription String
+  isPremium           Boolean        @default(false)
+  verificataionStatus BusinessStatus @default(PENDING)
+  logo                String?
+  featuredImage       String?
+  claimStatus         ClaimStatus    @default(UNCLAIMIED)
+  claimedBy           String?
+  ownerId             Int
+  categoryId          Int
+  createdAt           DateTime       @default(now())
+  updatedAt           DateTime       @updatedAt
+
+  owner                User                  @relation(fields: [ownerId], references: [id])
+  category             Category              @relation(fields: [categoryId], references: [id])
+  location             Location?
+  contact              Contact?
+  businessGallery      BusinessGallery[]
+  businessSocialLinks  BusinessSocialLink[]
+  businessWorkingHours BusinessWorkingHour[]
+  businessFAQ          BusinessFAQ[]
+  review               Review[]
+  favourite            Favourite[]
+  enquiry              Enquiry[]
+}
+
+model Location {
+  id         Int      @id @default(autoincrement())
+  businessId String      @unique
+  address    String
+  areaId     Int     
+  cityId     Int    
+  stateId    Int     
+  countryId  Int      
+  pincode    String
+  latitude   Float
+  longitude  Float
+  mapLink    String
+  createdAt  DateTime @default(now())
+
+  business Business @relation(fields: [businessId], references: [id])
+  area     Area     @relation(fields: [areaId], references: [id])
+  city     City     @relation(fields: [cityId], references: [id])
+  state    State    @relation(fields: [stateId], references: [id])
+  country  Country  @relation(fields: [countryId], references: [id])
+}
+
+model Contact {
+  id         Int     @id @default(autoincrement())
+  businessId String     @unique
+  phone      String
+  email      String?
+  website    String?
+  whatsapp   String?
+
+  business Business @relation(fields: [businessId], references: [id])
+}
+
+model Country {
+  id        Int    @id @default(autoincrement())
+  name      String
+  isoCode   Int
+  phoneCode Int
+
+  states   State[]
+  locations Location[]
+}
+
+model State {
+  id        Int    @id @default(autoincrement())
+  name      String
+  countryId Int
+
+  cites    City[]
+  country  Country   @relation(fields: [countryId], references: [id])
+  locations Location[]
+}
+
+model City {
+  id        Int    @id @default(autoincrement())
+  name      String
+  stateId   Int
+  latitude  String
+  longitude String
+
+  areas    Area[]
+  state    State     @relation(fields: [stateId], references: [id])
+  locations Location[]
+}
+
+model Area {
+  id        Int    @id @default(autoincrement())
+  name      String
+  cityId    Int
+  pincode   Int
+  longitude Float
+  latitude  Float
+
+  city     City      @relation(fields: [cityId], references: [id])
+  locations Location[]
+}
+
+// user metadata
+model UserSession {
+  id        Int      @id @default(autoincrement())
+  userId    Int      @unique
+  token     String
+  device    String
+  ip        String
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+model BusinessGallery {
+  id         Int      @id @default(autoincrement())
+  businessId String
+  imageUrl   String
+  alt        String
+  createdAt  DateTime @default(now())
+
+  business Business @relation(fields: [businessId], references: [id])
+}
+
+model BusinessSocialLink {
+  id         Int      @id @default(autoincrement())
+  businessId String
+  platform   Platform
+  link       String
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  business Business @relation(fields: [businessId], references: [id])
+}
+
+model BusinessWorkingHour {
+  id         Int      @id @default(autoincrement())
+  businessId String
+  day        String
+  openTime   DateTime
+  closeTime  DateTime
+  isClosed   Boolean
+  createdAt  DateTime @default(now())
+
+  business Business @relation(fields: [businessId], references: [id])
+}
+
+model BusinessFAQ {
+  id         Int      @id @default(autoincrement())
+  businessId String
+  question   String
+  answer     String
+  createdAt  DateTime @default(now())
+
+  business Business @relation(fields: [businessId], references: [id])
+}
+
+model Review {
+  id           Int          @id @default(autoincrement())
+  businessId   String
+  userId       Int
+  rating       Int
+  reviewText   String
+  reviewSource ReviewSource @default(LOCAL)
+  createdAt    DateTime     @default(now())
+
+  user        User          @relation(fields: [userId], references: [id])
+  business    Business      @relation(fields: [businessId], references: [id])
+  reviewReply ReviewReply[]
+}
+
+model ReviewReply {
+  id        Int      @id @default(autoincrement())
+  reviewId  Int
+  userId    Int
+  replyText String
+  createdAt DateTime
+
+  user   User   @relation(fields: [userId], references: [id])
+  review Review @relation(fields: [reviewId], references: [id])
+}
+
+model BannerADS {
+  id              Int          @id @default(autoincrement())
+  imageUrlDesktop String
+  imageUrlMobile  String
+  redirectUrl     String?
+  businessId      Int?
+  categoryId      Int?
+  cityId          Int?
+  areaId          Int?
+  placement       Placement
+  isPaid          Boolean      @default(false)
+  price           Decimal
+  startDate       DateTime
+  endDate         DateTime
+  status          BannerStatus @default(ACTIVE)
+  sortOrder       Int
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+}
+
+model Favourite {
+  id         Int      @id @default(autoincrement())
+  userId     Int
+  businessId String
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  user     User     @relation(fields: [userId], references: [id])
+  business Business @relation(fields: [businessId], references: [id])
+}
+
+model Enquiry {
+  id         Int           @id @default(autoincrement())
+  businessId String
+  userId     Int
+  name       String
+  phone      String
+  email      String
+  message    String
+  source     EnquirySource @default(PROFILE)
+  pageUrl    String?
+  createdAt  DateTime      @default(now())
+
+  user     User     @relation(fields: [userId], references: [id])
+  business Business @relation(fields: [businessId], references: [id])
+}

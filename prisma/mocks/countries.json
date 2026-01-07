@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "India",
+    "isoCode": 356,
+    "phoneCode": 91
+  },
+  {
+    "id": 2,
+    "name": "United States",
+    "isoCode": 840,
+    "phoneCode": 1
+  },
+  {
+    "id": 3,
+    "name": "United Kingdom",
+    "isoCode": 826,
+    "phoneCode": 44
+  },
+  {
+    "id": 4,
+    "name": "Canada",
+    "isoCode": 124,
+    "phoneCode": 1
+  },
+  {
+    "id": 5,
+    "name": "Australia",
+    "isoCode": 36,
+    "phoneCode": 61
+  },
+  {
+    "id": 6,
+    "name": "Germany",
+    "isoCode": 276,
+    "phoneCode": 49
+  },
+  {
+    "id": 7,
+    "name": "France",
+    "isoCode": 250,
+    "phoneCode": 33
+  },
+  {
+    "id": 8,
+    "name": "Japan",
+    "isoCode": 392,
+    "phoneCode": 81
+  },
+  {
+    "id": 9,
+    "name": "Singapore",
+    "isoCode": 702,
+    "phoneCode": 65
+  },
+  {
+    "id": 10,
+    "name": "United Arab Emirates",
+    "isoCode": 784,
+    "phoneCode": 971
+  }
+]

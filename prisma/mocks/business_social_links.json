@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "businessId": "1",
+    "platform": "FACEBOOK",
+    "link": "https://facebook.com/masalahouse"
+  },
+  {
+    "id": 2,
+    "businessId": "1",
+    "platform": "INSTAGRAM",
+    "link": "https://instagram.com/masalahouse"
+  },
+  {
+    "id": 3,
+    "businessId": "2",
+    "platform": "FACEBOOK",
+    "link": "https://facebook.com/sagarratna"
+  },
+  {
+    "id": 4,
+    "businessId": "2",
+    "platform": "INSTAGRAM",
+    "link": "https://instagram.com/sagarratna"
+  },
+  {
+    "id": 5,
+    "businessId": "3",
+    "platform": "INSTAGRAM",
+    "link": "https://instagram.com/dragonwok"
+  },
+  {
+    "id": 6,
+    "businessId": "3",
+    "platform": "TWITTER",
+    "link": "https://twitter.com/dragonwok"
+  },
+  {
+    "id": 7,
+    "businessId": "4",
+    "platform": "FACEBOOK",
+    "link": "https://facebook.com/quickbites"
+  },
+  {
+    "id": 8,
+    "businessId": "5",
+    "platform": "FACEBOOK",
+    "link": "https://facebook.com/grandplazadelhi"
+  },
+  {
+    "id": 9,
+    "businessId": "5",
+    "platform": "INSTAGRAM",
+    "link": "https://instagram.com/grandplazadelhi"
+  },
+  {
+    "id": 10,
+    "businessId": "5",
+    "platform": "TWITTER",
+    "link": "https://twitter.com/grandplazadelhi"
+  },
+  {
+    "id": 11,
+    "businessId": "5",
+    "platform": "LINKEDIN",
+    "link": "https://linkedin.com/company/grandplazadelhi"
+  },
+  {
+    "id": 12,
+    "businessId": "8",
+    "platform": "FACEBOOK",
+    "link": "https://facebook.com/powerupelectrical"
+  },
+  {
+    "id": 13,
+    "businessId": "9",
+    "platform": "FACEBOOK",
+    "link": "https://facebook.com/citycarehospital"
+  },
+  {
+    "id": 14,
+    "businessId": "9",
+    "platform": "YOUTUBE",
+    "link": "https://youtube.com/@citycarehospital"
+  },
+  {
+    "id": 15,
+    "businessId": "9",
+    "platform": "INSTAGRAM",
+    "link": "https://instagram.com/citycarehospital"
+  },
+  {
+    "id": 16,
+    "businessId": "10",
+    "platform": "FACEBOOK",
+    "link": "https://facebook.com/healthfirstclinic"
+  },
+  {
+    "id": 17,
+    "businessId": "11",
+    "platform": "INSTAGRAM",
+    "link": "https://instagram.com/spiceroute"
+  },
+  {
+    "id": 18,
+    "businessId": "12",
+    "platform": "INSTAGRAM",
+    "link": "https://instagram.com/greenvalleyresort"
+  },
+  {
+    "id": 19,
+    "businessId": "12",
+    "platform": "FACEBOOK",
+    "link": "https://facebook.com/greenvalleyresort"
+  },
+  {
+    "id": 20,
+    "businessId": "12",
+    "platform": "YOUTUBE",
+    "link": "https://youtube.com/@greenvalleyresort"
+  }
+]

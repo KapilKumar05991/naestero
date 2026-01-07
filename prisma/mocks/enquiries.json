@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "businessId": "1",
+    "userId": 3,
+    "name": "Priya Sharma",
+    "phone": "9876543212",
+    "email": "priya@example.com",
+    "message": "Do you have a table available for 6 people tonight at 8 PM?",
+    "source": "PROFILE",
+    "pageUrl": "/business/the-masala-house-dehradun"
+  },
+  {
+    "id": 2,
+    "businessId": "1",
+    "userId": 6,
+    "name": "Vikram Singh",
+    "phone": "9876543215",
+    "email": "vikram@example.com",
+    "message": "Can I book your restaurant for a birthday party of 30 people?",
+    "source": "CALL",
+    "pageUrl": null
+  },
+  {
+    "id": 3,
+    "businessId": "2",
+    "userId": 5,
+    "name": "Sneha Reddy",
+    "phone": "9876543214",
+    "email": "sneha@example.com",
+    "message": "Do you have a party hall or private dining area?",
+    "source": "PROFILE",
+    "pageUrl": "/business/sagar-ratna-delhi"
+  },
+  {
+    "id": 4,
+    "businessId": "3",
+    "userId": 9,
+    "name": "Kavita Joshi",
+    "phone": "9876543218",
+    "email": "kavita@example.com",
+    "message": "Is home delivery available to Andheri East?",
+    "source": "WHATSAPP",
+    "pageUrl": null
+  },
+  {
+    "id": 5,
+    "businessId": "4",
+    "userId": 7,
+    "name": "Anita Gupta",
+    "phone": "9876543216",
+    "email": "anita@example.com",
+    "message": "I need to place a bulk order for 50 people for an office party. What are your rates?",
+    "source": "CALL",
+    "pageUrl": null
+  },
+  {
+    "id": 6,
+    "businessId": "5",
+    "userId": 8,
+    "name": "Rahul Verma",
+    "phone": "9876543217",
+    "email": "rahul@example.com",
+    "message": "I need a booking for 2 nights next weekend. Do you have deluxe rooms available?",
+    "source": "SEARCH",
+    "pageUrl": "/search?q=hotels+delhi"
+  },
+  {
+    "id": 7,
+    "businessId": "5",
+    "userId": 4,
+    "name": "Amit Patel",
+    "phone": "9876543213",
+    "email": "amit@example.com",
+    "message": "What are the charges for conference room rental for a full day?",
+    "source": "PROFILE",
+    "pageUrl": "/business/grand-plaza-hotel-delhi"
+  },
+  {
+    "id": 8,
+    "businessId": "6",
+    "userId": 2,
+    "name": "Rajesh Kumar",
+    "phone": "9876543211",
+    "email": "rajesh@example.com",
+    "message": "Do you provide monthly rental options for corporate guests?",
+    "source": "SEARCH",
+    "pageUrl": "/search?q=budget+hotels+pune"
+  },
+  {
+    "id": 9,
+    "businessId": "7",
+    "userId": 2,
+    "name": "Rajesh Kumar",
+    "phone": "9876543211",
+    "email": "rajesh@example.com",
+    "message": "Urgent: I have a leaking pipe in my bathroom. Can you send someone immediately?",
+    "source": "CALL",
+    "pageUrl": null
+  },
+  {
+    "id": 10,
+    "businessId": "7",
+    "userId": 10,
+    "name": "Suresh Menon",
+    "phone": "9876543219",
+    "email": "suresh@example.com",
+    "message": "I need to install a new water heater. What are your charges?",
+    "source": "WHATSAPP",
+    "pageUrl": null
+  },
+  {
+    "id": 11,
+    "businessId": "8",
+    "userId": 6,
+    "name": "Vikram Singh",
+    "phone": "9876543215",
+    "email": "vikram@example.com",
+    "message": "I need electrical wiring for my new office. Can you provide a quotation?",
+    "source": "PROFILE",
+    "pageUrl": "/business/powerup-electricians-mumbai"
+  },
+  {
+    "id": 12,
+    "businessId": "9",
+    "userId": 10,
+    "name": "Suresh Menon",
+    "phone": "9876543219",
+    "email": "suresh@example.com",
+    "message": "I need an appointment with a cardiologist. Is Dr. Sharma available this week?",
+    "source": "WHATSAPP",
+    "pageUrl": null
+  },
+  {
+    "id": 13,
+    "businessId": "9",
+    "userId": 3,
+    "name": "Priya Sharma",
+    "phone": "9876543212",
+    "email": "priya@example.com",
+    "message": "Do you have facilities for MRI and CT scans? What are the charges?",
+    "source": "PROFILE",
+    "pageUrl": "/business/city-care-hospital-bangalore"
+  },
+  {
+    "id": 14,
+    "businessId": "10",
+    "userId": 4,
+    "name": "Amit Patel",
+    "phone": "9876543213",
+    "email": "amit@example.com",
+    "message": "My child needs vaccination. Do I need to book an appointment?",
+    "source": "PROFILE",
+    "pageUrl": "/business/healthfirst-clinic-chennai"
+  },
+  {
+    "id": 15,
+    "businessId": "11",
+    "userId": 8,
+    "name": "Rahul Verma",
+    "phone": "9876543217",
+    "email": "rahul@example.com",
+    "message": "Do you serve traditional Rajasthani thali? What's the price?",
+    "source": "SEARCH",
+    "pageUrl": "/search?q=rajasthani+food+jaipur"
+  },
+  {
+    "id": 16,
+    "businessId": "12",
+    "userId": 3,
+    "name": "Priya Sharma",
+    "phone": "9876543212",
+    "email": "priya@example.com",
+    "message": "I want to book your resort for my anniversary celebration. Do you have special packages?",
+    "source": "SEARCH",
+    "pageUrl": "/search?q=resorts+near+dehradun"
+  },
+  {
+    "id": 17,
+    "businessId": "12",
+    "userId": 5,
+    "name": "Sneha Reddy",
+    "phone": "9876543214",
+    "email": "sneha@example.com",
+    "message": "What adventure activities do you offer? Are they suitable for children?",
+    "source": "PROFILE",
+    "pageUrl": "/business/green-valley-resort-dehradun"
+  },
+  {
+    "id": 18,
+    "businessId": "1",
+    "userId": 9,
+    "name": "Kavita Joshi",
+    "phone": "9876543218",
+    "email": "kavita@example.com",
+    "message": "Do you offer any discounts for senior citizens?",
+    "source": "PROFILE",
+    "pageUrl": "/business/the-masala-house-dehradun"
+  },
+  {
+    "id": 19,
+    "businessId": "3",
+    "userId": 7,
+    "name": "Anita Gupta",
+    "phone": "9876543216",
+    "email": "anita@example.com",
+    "message": "Do you have gluten-free options on your menu?",
+    "source": "WHATSAPP",
+    "pageUrl": null
+  },
+  {
+    "id": 20,
+    "businessId": "8",
+    "userId": 9,
+    "name": "Kavita Joshi",
+    "phone": "9876543218",
+    "email": "kavita@example.com",
+    "message": "I have frequent power fluctuations. Can you install a voltage stabilizer?",
+    "source": "CALL",
+    "pageUrl": null
+  }
+]
